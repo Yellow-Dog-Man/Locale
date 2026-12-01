@@ -2,7 +2,6 @@
     "localeCode": "de",
     "authors": ["3x1t_5tyl3", "Ardes", "Avunia Takiya", "Banane9", "Blaze", "Bluigi", "DeadDr4gon", "dfgHiatus", "Elektrospy", "Holy", "InnocentThief", "JackTheFoxOtter", "JavaDerg", "m1nt_", "mpmxyz", "MR-Alex", "Muppeq", "Psychpsyo", "Schwefelhexafluorid", "Tidurian", "Tillikum"],
     "messages": {
-
         "General.OK": "OK",
         "General.Start": "Start",
         "General.Finish": "Fertigstellen",
@@ -144,7 +143,7 @@
         "Inventory.Favorite.ColorDialog": "Farbauswahl favorisieren",
         "Inventory.Favorite.Hyperlink": "URL-Anzeige favorisieren",
         "Inventory.Favorite.Document": "Dokumentenanzeige favorisieren",
-        "Inventory.SpawnFacet": "Facet spawnen",
+        "Inventory.SpawnFacet": "Facet erzeugen",
 
         "Dash.Screens.Home": "Home",
         "Dash.Screens.Worlds": "Welten",
@@ -662,7 +661,7 @@
         "Session.JoinVerifier.ComponentWarning": "<color=red>WARNUNG:</color> Zum aktuellen Zeitpunkt gibt es keinen Mechanismus der es verhindert, die benutzerdefinierte Beitrittskontrolle nach dem aktivieren zu verändern. Wenn Sie sich Sorgen um Manipulation des ProtoFlux-Setups der benutzerdefinierten Beitrittskontrolle machen, BENUTZEN SIE DIESES FEATURE NICHT, und AKTIVIEREN SIE ES NICHT in Ihren Welten.",
         "Session.JoinVerifier.SetCustomVerifier": "Festlegen als benutzerdefinierte Beitrittskontrolle",
 
-        "Permissions.NotAllowedToSpawn": "Sie sind nicht berechtigt, hier Gegenstände zu spawnen.",
+        "Permissions.NotAllowedToSpawn": "Sie sind nicht berechtigt, hier Gegenstände zu erzeugen.",
         "Permissions.NotAllowedToSave": "Sie sind nicht berechtigt, Gegenstände aus dieser Welt zu speichern.",
         "Permissions.NotAllowedToSwapAvatar": "Sie sind nicht berechtigt, hier einen personalisierten Avatar zu nutzen.",
         "Permissions.SavingDisabledForItem": "Speichern ist für diesen Gegenstand gesperrt.",
@@ -1127,7 +1126,7 @@
         "Importer.Model.Advanced.Optimize": "Modell/Szene optimieren",
         "Importer.Model.Advanced.SplitSubmeshes": "Submeshes spalten",
         "Importer.Model.Advanced.RandomColors": "Zufällige Farben generieren",
-        "Importer.Model.Advanced.SpawnMaterialOrbs": "Material-Orbs spawnen",
+        "Importer.Model.Advanced.SpawnMaterialOrbs": "Material-Orbs erzeugen",
         "Importer.Model.Advanced.ImagesByName": "Bilder per Name importieren",
         "Importer.Model.Advanced.ForcePointFiltering": "Point-Filterung erzwingen",
         "Importer.Model.Advanced.ForceNoMipMaps": "Keine MipMaps",
@@ -1286,6 +1285,7 @@
         "CameraControl.Mode.World": "Welt",
         "CameraControl.Mode.Manual": "Manuell",
 
+        "CameraControl.Settings.Vertical": "Vertikal",
         "CameraControl.Settings.AvoidOcclusion": "Verdeckung vermeiden",
         "CameraControl.Settings.KeepInWorldspace": "Im Worldspace bleiben",
         "CameraControl.Settings.MovementWobble": "Wobble-Bewegung",
@@ -1321,7 +1321,7 @@
         "CameraControl.Control.RenderPrivateUI": "Private Benutzeroberfläche sichtbar",
         "CameraControl.Control.MotionBlur": "Bewegungsunschärfe",
         "CameraControl.Control.ScreenSpaceReflections": "Bildschirmreflexionen",
-        "CameraControl.Control.SpawnPhotoInWorld": "Foto in der Welt spawnen",
+        "CameraControl.Control.SpawnPhotoInWorld": "Foto in der Welt erzeugen",
         "CameraControl.Control.FlipPreview": "Vorschau spiegeln",
         "CameraControl.Control.GroupDetectionRadius": "Gruppen-Erkennungs-Radius: {n} m",
         "CameraControl.Control.GroupExcludeBoundary": "Gruppen-Ausschluss-Grenze: {n} m",
@@ -1435,7 +1435,7 @@
         "Settings.NamePlateSettings": "Namensschilder",
         "Settings.LaserSettings": "Interaktionslaser",
         "Settings.DesktopViewSettings": "Desktop Ansicht",
-        "Settings.PhotoCaptureSettings": "schnelle Fotoaufnahme",
+        "Settings.PhotoCaptureSettings": "schnelle Medienaufnahme",
 
         "Settings.DesktopRenderSettings": "Desktop Darstellungs-Einstellungen",
 
@@ -1545,6 +1545,8 @@
         "Settings.MediaPrivacySettings.MediaMetadataOptOut.Description": "Wenn Sie diese Option aktivieren, werden Ihre Metadaten aus aufgenommenen Medien (typischerweise virtuelle Fotos und Audioaufnahmen) herausgehalten. Sie werden weiterhin in diesen Medien erscheinen, aber es werden keine zusätzlichen Informationen wie Ihre UserID und Ihre Position in der Szene mitgespeichert.\n\nWenn Sie bemerken, dass Benutzer ihre Client-Programme so modifizieren, dass diese Option ignoriert wird, melden Sie sie bitte dem Moderationsteam, da dies als Belästigung gewertet wird.",
         "Settings.MediaPrivacySettings.HideInScreenshots": "Zeigen sie mich nicht in Screenshots",
         "Settings.MediaPrivacySettings.HideInScreenshots.Description": "Wenn dies aktiviert ist, werden Sie auf Screenshots, die im Spiel aufgenommen wurden, nicht dargestellt.\n\n<color=hero.red>WICHTIG:</color> Bitte beachten Sie, dass dies keine Auswirkungen auf Echtzeitkameras, mit Methoden außerhalb des Spiels aufgenommenen Screenshots, oder Aufnahmen, die möglicherweise mit anderen Methoden als Teil der Weltmechanik in der virtuellen Welt gemacht werden, hat.",
+        "Settings.MediaPrivacySettings.HideInVideos": "Zeigen sie mich nicht in Videos",
+        "Settings.MediaPrivacySettings.HideInVideos.Description": "Wenn diese Einstellung aktiv ist, werden Sie in innerhalb des Spiels aufgenommenen Videos nicht sichtbar und hörbar sein.\n\n<color=hero.red>WICHTIG:</color> Bitte beachten Sie, dass dies keine Videos betrifft, die mittels anderer Methoden von ausserhalb des Spiels aufgenommen werden, oder die möglicherweise als Teil der Welt-Mechanik innerhalb des Spiels aufgenommen werden.",
 
         "Settings.MediaPrivacySettings.StripImageFileMetadata": "Bild-Metadaten beim Import entfernen",
         "Settings.MediaPrivacySettings.StripImageFileMetadata.Description": "Wenn diese Option aktiviert ist, werden Metadaten beim <b>Import</b> aus den Bildern entfernt.\n\nDazu gehören EXIF, eingebettete Kommentare, IPTC, XMP und GEOTIFF-Metadaten.\n\nAußerdem werden alle Standortdaten (z. B. GPS) aus den Metadaten entfernt.\n\nBetrifft <b>nicht</b> Dateien, die mit der Option \"Rohdatei\" importiert werden.",
@@ -1954,10 +1956,18 @@
         "Settings.DesktopViewSettings.HideMenuButtonInVR": "Menü-Schaltfläche in VR ausblenden",
         "Settings.DesktopViewSettings.HideMenuButtonInVR.Description": "Im VR-Modus wird die Hamburger-Menü-Schaltfläche im Desktop Tab ausgeblendet. Sie können das Menü öffnen, indem Sie auf den Bildschirm zielen und den Kontextmenü-Knopf drücken.",        
 
-        "Settings.PhotoCaptureSettings.FingerGestureEnabled": "Finger-Foto-Geste",
+        "Settings.PhotoCaptureSettings.FingerGestureEnabled": "Finger-Foto/Video-Geste",
         "Settings.PhotoCaptureSettings.FingerGestureEnabled.Description": "Wenn dies aktiviert ist, können Sie schnell Fotos in Welten aufnehmen, indem Sie einen Rahmen aus ihren Fingern formen und dann einen ihrer Zeigefinger krümmen.",
+        "Settings.PhotoCaptureSettings.SpawnPhotos": "Fotos erzeugen",
+        "Settings.PhotoCaptureSettings.SpawnPhotos.Description": "Wenn dies aktiv ist, werden aufgenommene Fotos automatisch in der Welt erscheinen, wenn dies erlaubt ist.<br><br>Schalten Sie diese Option aus, wenn die Fotos nicht erscheinen sollen. Sie werden weiterhin automatisch gespeichert und in Ihre Dokumente exportiert.",
+        "Settings.PhotoCaptureSettings.SpawnVideos": "Videos erzeugen",
+        "Settings.PhotoCaptureSettings.SpawnVideos.Description": "Wenn dies aktiv ist, werden aufgenommene Videos automatisch in der Welt erscheinen, wenn dies erlaubt ist.<br><br>Schalten Sie diese Option aus, wenn die Videos nicht erscheinen sollen. Sie werden weiterhin automatisch gespeichert und in Ihre Dokumente exportiert.",
+        "Settings.PhotoCaptureSettings.VideoRecording"
         "Settings.PhotoCaptureSettings.VideoRecording": "Video aufnehmen<sup><color=hero.red>BETA",
         "Settings.PhotoCaptureSettings.VideoRecording.Description": "Wenn dies eingeschaltet ist, können Sie durch kurzes Halten der Timer-Foto-Geste eine Videoaufnahme starten. Diese Funktion ist momentan noch eine Betaversion und kann deshalb möglicherweise nicht korrekt funktionieren. Bitte melden Sie Probleme auf GitHub!",
+        "Settings.PhotoCaptureSettings.VideoRecordingStabilization": "Videostabilisierung",
+        "Settings.PhotoCaptureSettings.VideoRecordingStabilization.Description": "Verwenden Sie dies, um bei der Aufnahme die Video-Geste und das Sichtfeld zu stabilisieren (zu glätten). Größere Werte verstärken die Glättung, verzögern aber die Reaktion auf Ihre Bewegungen.",
+
         "Settings.PhotoCaptureSettings.NormalCaptureResolution": "Fotoauflösung",
         "Settings.PhotoCaptureSettings.NormalCaptureResolution.Description": "Hier können Sie die Auflösung für normale Fotos festlegen, die mit der Finger-Foto-Geste oder dem Desktop-Shortcut aufgenommen wurden. Höhere Auflösungen brauchen länger zum Verarbeiten und verbrauchen mehr Speicherplatz, bilden aber mehr Details ab.",
         "Settings.PhotoCaptureSettings.TimerCaptureResolution": "Zeitauslöser Fotoauflösung",
@@ -1990,6 +2000,12 @@
         "Settings.VideoCaptureSettings.VideoBitrateMbps.Description": "Das Video wird bei der Aufnahme mit dieser Bitrate encodiert. Eine hohe Bitrate erzeugt eine bessere Bildqualität, aber auch größere Dateien.",
         "Settings.VideoCaptureSettings.AudioBitrateKbps": "Audio Bitrate Kbps",
         "Settings.VideoCaptureSettings.AudioBitrateKbps.Description": "Die Bitrate, mit der das Audio-Signal im Video encodiert wird. Eine hohe Bitrage führt zu einer besseren Audioqualität, wird die Dateigröße aber leicht erhöhen.",
+        "Settings.VideoCaptureSettings.Resolution": "Auflösung",
+        "Settings.VideoCaptureSettings.Resolution.Description": "Bestimmt, in welcher Auflösung Videos aufgenommen werden. Auch die Auflösung der Vorschau der Streaming-Kamera wird hiermit eingestellt.<br><br><color=hero.red>WARNUNG:</color> Auflösungen über 1080p können zu belastend sein, verwenden Sie sie mit Vorsicht.",
+        "Settings.VideoCaptureSettings.UseHardwareEncoding": "Hardware-Encoder verwenden",
+        "Settings.VideoCaptureSettings.UseHardwareEncoding.Description": "Wenn dies eingeschaltet ist, wird ein Hardware-Encoder zur Encodierung des Videos verwendet, falls er verfügbar ist. Dies kann möglicherweise zu einer höheren Performance führen.<br><br>Wenn dies ausgeschaltet ist, wird immer ein Software-Encoder verwendet.<br><br>Schalten Sie diese Option aus, falls Sie Probleme mit Ihrem Hardware-Encoder haben oder Sie die Qualität des Software-Encoders bevorzugen.",
+        "Settings.VideoCaptureSettings.UseExtraIOBuffering": "Extra IO-Puffer verwenden",
+        "Settings.VideoCaptureSettings.UseExtraIOBuffering.Description": "Wenn aktiv, verwendet eine Videoaufnahme immer einen zusätzlichen Puffer für IO-Operationen. Schalten Sie diese Option ein, falls Ihre aufgenommenen Videos ruckeln.<br><br>Hinweis: Wenn erkannt wird, das die Ausgabedatei auf eine Festplatte statt auf eine SSD geschrieben wird, wird diese Einstellung automatisch verwendet.",
         
         "Settings.DesktopRenderSettings.FieldOfView": "Sichtfeld",
         "Settings.DesktopRenderSettings.FieldOfView.Description": "Hiermit können Sie ihr Sichtfeld (FOV) anpassen, wenn Sie im Desktop-Modus sind. Höhere Werte verursachen eine weitere Sicht, haben jedoch auch mehr Verzerrungen am Rand.",
@@ -2058,7 +2074,7 @@
         "Settings.InteractiveCameraAnchorSettings.UseLinearInterpolation": "Lineare Interpolation",
         "Settings.InteractiveCameraAnchorSettings.UseLinearInterpolation.Description": "Hiermit können Sie lineare anstelle von geglätteter Interpolation für die Bewegung zwischen Ankerpunkten verwenden. Lineare Interpolation beginnt und endet schlagartig, behält aber für die Dauer der Bewegung eine konstante Bewegungsgeschwindigkeit bei, unabhängig vom Abstand zwischen den Ankerpunkten. Dies bedeutet, dass die Kamerafahrt länger dauert, wenn die Ankerpunkte weiter voneinander entfernt sind.",
 
-        "Settings.InteractiveCameraPhotoSettings.SpawnPhotoInWorld": "Foto in der Welt spawnen",
+        "Settings.InteractiveCameraPhotoSettings.SpawnPhotoInWorld": "Foto in der Welt erzeugen",
         "Settings.InteractiveCameraPhotoSettings.SpawnPhotoInWorld.Description": "Wenn dies aktiviert ist werden Fotos, die Sie mit der Benutzerkamera aufnehmen, in der Welt erscheinen. Wenn es deaktiviert ist wird das Foto nur in ihrem Dokumente-Ordner und Inventar (sofern ein Pfad für automatisch gespeicherte Screenshots konfiguriert ist) gespeichert.",
 
         "Settings.InteractiveCameraPostProcessingSettings.MotionBlur": "Bewegungsunschärfe",
@@ -2898,7 +2914,7 @@
         "CloudHome.Info.ModerationTab.Content": "Sicherheit ist uns wichtig. Wenn Sie Hilfe benötigen oder einen anderen Benutzer melden möchten, erstellen Sie ein Ticket in unserem <u><color=hero.cyan>Moderations-Portal.</color></u><sprite name=hyperlink><br><br>Wir haben ein starkes Team von freiwilligen Moderatoren <sprite name=modbadge>, die diese Community sicher halten! Bitte erstellen sie ein Ticket, wenn Sie Fragen haben oder Verhalten sehen, das unsere Richtlinien verletzt.",
 
         "CloudHome.Info.InventoryTab.Title": "Speichern Sie Ihre Objekte!",
-        "CloudHome.Info.InventoryTab.Content": "Das <i><color=hero.purple>Inventar</color></i> in Ihrem <i><color=hero.purple>Dashboard</color></i> beinhaltet Ihre gespeicherten Avatare und Objekte. <br><br>Der <i><color=hero.purple>Essentials</color></i> Ordner enthält einige Objekte, mit denen Sie spielen können; Sie können Objekte durch Doppelklick spawnen!",
+        "CloudHome.Info.InventoryTab.Content": "Das <i><color=hero.purple>Inventar</color></i> in Ihrem <i><color=hero.purple>Dashboard</color></i> beinhaltet Ihre gespeicherten Avatare und Objekte. <br><br>Der <i><color=hero.purple>Essentials</color></i> Ordner enthält einige Objekte, mit denen Sie spielen können; Sie können Objekte durch Doppelklick erzeugen!",
 
         "CloudHome.Info.ToolsTab.Title": "Editieren in Welten!",
         "CloudHome.Info.ToolsTab.Content": "Eine Besonderheit von {appName} ist die Möglichkeit einfach Dinge direkt im Spiel erstellen oder bearbeiten zu können.<br><br>Ja, das heißt genau hier! Oder irgendwo anders - die Werkzeuge, die Sie unter <i><color=hero.purple>Essentials -> Tools</color></i> in Ihrem Inventar finden, ermöglichen es Ihnen, die Welt um Sie herum einfach nach Ihren Wünschen zu gestalten.",
@@ -3577,7 +3593,7 @@
         "Help.General.OnlineStatus.Offline.Content": "Wenn Sie nicht angemeldet sind, werden Sie für alle anderen Benutzer als <b><color=hero.purple>offline</closeall> angezeigt. Sie werden auch als offline angezeigt, wenn Sie unsichtbar sind.",
 
         "Help.General.Saving": "Speichern",
-        "Help.General.Saving.Content": "Wenn Sie Gegenstände abspeichern, können Sie diese später überall benutzen, wo Sie sie spawnen können.<br><br>Um einen Gegenstand zu speichern, navigieren Sie zuerst zu dem Ordner in Ihrem <b><color=hero.cyan>Inventar</color></b>, in dem Sie ihn speichern wollen, dann greifen Sie den Gegenstand mit <b><color=hero.purple>{Grip_Input}</closeall>. Während Sie das Objekt halten, drücken Sie den <color=hero.green><b>Gehaltenes Objekt speichern</b></Color> Knopf in Ihrem Inventar. Dies speichert den Gegenstand in dem aktuellen Inventar-Ordner ab.<br><br>Sie können auch Dinge speichern ohne das Dashboard zu benutzen. Dazu öffnen Sie das <b><color=hero.Cyan>Kontext-Menü</closeall> durch {is_using_vive_wands, select, True {schnelles } other {}}drücken von <b><color=hero.purple>{Context_Menu_Input}</closeall>, während Sie den Gegenstand halten, und wählen <sprite name=SaveIcon> <b><color=hero.Cyan>Ins Inventar speichern</closeall> aus.<br><br>Nachdem Sie den Speichern-Knopf gedrückt haben, sehen Sie die Anzeige <b><color=hero.cyan>Synchronisiere</closeall> im Synchronisations-Facet oben rechts in Ihrem Dashboard. Dies zeigt in Prozent den Verlauf der Synchronisation an, während der Gegenstand in die Cloud hochgeladen wird. Wenn sie mehrere Kopien eines Gegenstandes abspeichern, werden nur die gemachten <b>Änderungen</b> an dem Gegenstand gespeichert. Wenn Sie beispielsweise einen Avatar speichern, dann seine Haarfarbe ändern und ihn erneut abspeichern, wird nur so viel Speicherplatz belegt wie für ein einzelnes Exemplar des Avatars und die Unterschiede zwischen den beiden Versionen des Avatars nötig ist - aber nicht soviel wie für zwei vollständige Kopien des Avatars.",
+        "Help.General.Saving.Content": "Wenn Sie Gegenstände abspeichern, können Sie diese später überall benutzen, wo Sie sie erstellen können.<br><br>Um einen Gegenstand zu speichern, navigieren Sie zuerst zu dem Ordner in Ihrem <b><color=hero.cyan>Inventar</color></b>, in dem Sie ihn speichern wollen, dann greifen Sie den Gegenstand mit <b><color=hero.purple>{Grip_Input}</closeall>. Während Sie das Objekt halten, drücken Sie den <color=hero.green><b>Gehaltenes Objekt speichern</b></Color> Knopf in Ihrem Inventar. Dies speichert den Gegenstand in dem aktuellen Inventar-Ordner ab.<br><br>Sie können auch Dinge speichern ohne das Dashboard zu benutzen. Dazu öffnen Sie das <b><color=hero.Cyan>Kontext-Menü</closeall> durch {is_using_vive_wands, select, True {schnelles } other {}}drücken von <b><color=hero.purple>{Context_Menu_Input}</closeall>, während Sie den Gegenstand halten, und wählen <sprite name=SaveIcon> <b><color=hero.Cyan>Ins Inventar speichern</closeall> aus.<br><br>Nachdem Sie den Speichern-Knopf gedrückt haben, sehen Sie die Anzeige <b><color=hero.cyan>Synchronisiere</closeall> im Synchronisations-Facet oben rechts in Ihrem Dashboard. Dies zeigt in Prozent den Verlauf der Synchronisation an, während der Gegenstand in die Cloud hochgeladen wird. Wenn sie mehrere Kopien eines Gegenstandes abspeichern, werden nur die gemachten <b>Änderungen</b> an dem Gegenstand gespeichert. Wenn Sie beispielsweise einen Avatar speichern, dann seine Haarfarbe ändern und ihn erneut abspeichern, wird nur so viel Speicherplatz belegt wie für ein einzelnes Exemplar des Avatars und die Unterschiede zwischen den beiden Versionen des Avatars nötig ist - aber nicht soviel wie für zwei vollständige Kopien des Avatars.",
 
         "Help.General.Favoriting": "Favorisieren",
         "Help.General.Favoriting.Content": "Einige Gegenstände, wie z.B. Ihr Avatar, Ihre Tastatur oder die Stream-Kamera, können <b><color=hero.purple>favorisiert</closeall> sein. Dadurch können Sie die Standardversionen der Gegenstände durch geänderte und angepasste Versionen ersetzen.<br><br>Favorisierte Gegenstände werden mit einem pinkfarbenen Hintergrund im <color=hero.yellow><b>Inventar</closeall> angezeigt.<br><br>Hier können Sie eine Liste der <b><color=hero.yellow>favorisierbaren Gegenstände</closeall> sehen:",
