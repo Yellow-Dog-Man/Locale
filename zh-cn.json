@@ -2553,9 +2553,9 @@
 
         "Inspector.NewSystem.Warning": "<color=red><size=125%>警告！</size></color><br> 该组件是新添加系统的一部分, 目前仍在开发中。虽然我们欢迎您开始尝试使用它, 但请注意, 我们可能会对其进行破坏性更改, 届时将需要您更新您的内容。<br><br>如果您想确保使用它构建的任何内容具有长期的兼容性, 请等待此提示消失。",
 
-        "Inspector.AI_GeneratedContent.Info": "此组件用于标记由生成式 AI 生成的内容。建议将其放在通过这些方式生成的对象的根对象（即最上层的父级对象）上。当该物品被保存到库存时，会自动添加标签；当世界在包含这些组件的情况下保存时，同样会添加标签。这些自动添加的标签可让用户对此类内容进行过滤。你还可以选择性地提供详细的使用说明。<br><br>有关此组件的使用细则和规定，请参阅我们的生成式 AI 披露政策。",
+        "Inspector.AI_GeneratedContent.Info": "此组件用于标记由生成式 AI 生成的内容。建议将其放在通过这些方式生成的对象的主层级上。当该物品被保存到物品库时，会自动添加标签；当世界在包含这些组件的情况下保存时，同样会添加标签。这些自动添加的标签可让用户对此类内容进行过滤。你还可以选择性地提供详细的使用说明。<br><br>有关此组件的使用细则和规定，请参阅我们的生成式 AI 披露政策。",
         "Inspector.AI_GeneratedContent.OptionalDetails": "使用情况的补充说明（可选）",
-        "Inspector.HumanMadeContent.Info": "此组件将该对象层级（该对象及其所有子级）标记为经认证的人类创作，未使用生成式 AI 技术。有关此标签的使用细则和规定，请参阅我们的生成式 AI 披露政策。当它位于被保存物品的根对象上时，会生成自动标签，以便进行过滤和搜索。",
+        "Inspector.HumanMadeContent.Info": "此组件将该对象标记为经认证的人类创作，未使用生成式 AI 技术。有关此标签的使用细则和规定，请参阅我们的生成式 AI 披露政策。当它位于被保存物品的根对象上时，会生成自动标签，以便进行过滤和搜索。",
         
         "Inspector.ParticleSystem.BasicInfo": "粒子: {count}, 帧率: {fps}, 模拟时间: {time}, 提交时间: {renderSubmitTime}, 渲染分配: {allocationCount}",
         "Inspector.ParticleSystem.TrailInfo": "尾迹: {trailCount} (容量: {trailCapacity}), 尾迹点容量: {trailPointCapacity}, 分配: {allocationCount}",
