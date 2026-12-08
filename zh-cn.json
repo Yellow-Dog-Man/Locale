@@ -312,6 +312,30 @@
         "World.Detail.Tags": "标签",
         "World.Detail.ActionsHeader": "动作: ",
 
+        "World.Detail.AI_Use": "AI 使用情况",
+        "World.Detail.AI_Use.HumanMade": "已认证为人类创作",
+        "World.Detail.AI_Use.NoneSpecified": "未说明",
+        "World.Detail.AI_Use.GeneralUse": "使用了生成式 AI（未提供具体说明）",
+        "World.Detail.AI_Use.GeneralUseModeration": "已有生成式 AI 使用的报告",
+        "World.Detail.AI_Use.Translation": "AI 翻译",
+        "World.Detail.AI_Use.LiveInteraction": "包含与生成式 AI 的实时互动",
+        "World.Detail.AI_Use.Tools": "使用的 AI 工具",
+        "World.Detail.AI_Use.Description": "使用说明",
+        "World.Detail.AI_Use.HierarchyPercent": "已标记层级：{percent}",
+
+        "AI_ContentType.Text": "文本",
+        "AI_ContentType.Image": "图像",
+        "AI_ContentType.Audio": "音频",
+        "AI_ContentType.Video": "视频",
+        "AI_ContentType.Model": "模型",
+        "AI_ContentType.Scene": "场景",
+        "AI_ContentType.Code": "代码",
+
+        "AI_UsageLevel.None" : "无",
+        "AI_UsageLevel.Concepts" : "概念构思",
+        "AI_UsageLevel.Modifications" : "修改润色",
+        "AI_UsageLevel.Generation" : "直接生成",
+
         "World.Category.Everything": "所有",
         "World.Category.Featured": "精选",
         "World.Category.PublishedWorlds": "发布的世界",
@@ -360,6 +384,7 @@
         "World.Filter.SubmittedToGroup": "提交给群组: ",
         "World.Filter.Featured": "仅精选",
         "World.Filter.MyWorlds": "我的世界",
+        "World.Filter.GlobalFilters": "使用全局过滤器",
         "World.Filter.SessionFiltering": "房间过滤: ",
         "World.Filter.MinimumUsers": "最低人数: <b>{n}</b>",
         "World.Filter.MinimumContacts": "最低好友数量: <b>{n}</b>",
@@ -1837,6 +1862,31 @@
 
         "Settings.LegacyFeatureSettings.PreserveLegacyReverbZoneHandling": "保留旧版混响区处理方式",
         "Settings.LegacyFeatureSettings.PreserveLegacyReverbZoneHandling.Description": "启用后, 所有已启用空间化效果的旧版音频内容将自动忽略混响区, 以保持旧版音频系统的限制特性。<br><br>开启此设置并重新加载旧版内容。转换后的旧版内容一旦保存, 该选项将被\"固化\", 后续需手动调整设置。",
+        
+        
+        "Settings.AI_FilteringSettings": "生成式 AI 内容过滤",
+        "Settings.AI_FilteringSettings.FilterGenerativeAI": "过滤生成式 AI 内容",
+        "Settings.AI_FilteringSettings.FilterGenerativeAI.Description": "开启后，带有生成式 AI 标签的已发布内容将在默认列表中被过滤。<br><br>这不会影响你在会话中实时看到的内容。<br><br>启用后，你可以自定义过滤规则，允许特定的使用类型出现在列表中。",
+        "Settings.AI_FilteringSettings.AllowWhenHierarchyPercentIsBelow": "层级占比低于以下数值时允许",
+        "Settings.AI_FilteringSettings.AllowWhenHierarchyPercentIsBelow.Description": "当内容标明其层级中有多少由生成式 AI 制作时，如果总使用占比低于此百分比，你可以允许该内容出现在列表中。<br><br>此项优先于下方的其他过滤规则：无论具体使用类型如何，或未说明具体使用类型，都允许该内容被列出。",
+        "Settings.AI_FilteringSettings.AllowTranslation": "允许翻译",
+        "Settings.AI_FilteringSettings.AllowTranslation.Description": "允许列出仅将生成式 AI 用于翻译的内容",
+        "Settings.AI_FilteringSettings.AllowLiveInteraction": "允许实时互动",
+        "Settings.AI_FilteringSettings.AllowLiveInteraction.Description": "允许列出包含与生成式 AI 系统实时互动的内容",
+        "Settings.AI_FilteringSettings.AllowTextUsageLevel": "文本允许的最高使用等级",
+        "Settings.AI_FilteringSettings.AllowTextUsageLevel.Description": "任何生成式 AI 参与程度不高于此等级的文本内容。",
+        "Settings.AI_FilteringSettings.AllowImageUsageLevel": "图像允许的最高使用等级",
+        "Settings.AI_FilteringSettings.AllowImageUsageLevel.Description": "任何生成式 AI 参与程度不高于此等级的图像内容。",
+        "Settings.AI_FilteringSettings.AllowAudioUsageLevel": "音频允许的最高使用等级",
+        "Settings.AI_FilteringSettings.AllowAudioUsageLevel.Description": "任何生成式 AI 参与程度不高于此等级的音频内容。",
+        "Settings.AI_FilteringSettings.AllowVideoUsageLevel": "视频允许的最高使用等级",
+        "Settings.AI_FilteringSettings.AllowVideoUsageLevel.Description": "任何生成式 AI 参与程度不高于此等级的视频内容。",
+        "Settings.AI_FilteringSettings.AllowModelUsageLevel": "3D 模型允许的最高使用等级",
+        "Settings.AI_FilteringSettings.AllowModelUsageLevel.Description": "任何生成式 AI 参与程度不高于此等级的 3D 模型内容。",
+        "Settings.AI_FilteringSettings.AllowSceneUsageLevel": "场景与物体允许的最高使用等级",
+        "Settings.AI_FilteringSettings.AllowSceneUsageLevel.Description": "任何生成式 AI 参与程度不高于此等级的场景与物体（层级结构及组件）。",
+        "Settings.AI_FilteringSettings.AllowCodeUsageLevel": "代码允许的最高使用等级",
+        "Settings.AI_FilteringSettings.AllowCodeUsageLevel.Description": "任何生成式 AI 参与程度不高于此等级的代码。",
 
         "Settings.TwitchInterfaceSettings.ChannelName": "Twitch 频道名",
         "Settings.TwitchInterfaceSettings.ChannelName.Description": "这将为相机仪表板中的 Twitch 聊天面板设置默认的 Twitch 频道名称。这主要用于希望看到 Twitch 聊天的 Twitch 主播而设计的。",
@@ -2503,8 +2553,10 @@
 
         "Inspector.NewSystem.Warning": "<color=red><size=125%>警告！</size></color><br> 该组件是新添加系统的一部分, 目前仍在开发中。虽然我们欢迎您开始尝试使用它, 但请注意, 我们可能会对其进行破坏性更改, 届时将需要您更新您的内容。<br><br>如果您想确保使用它构建的任何内容具有长期的兼容性, 请等待此提示消失。",
 
-        "Inspector.AI_GeneratedContent.Info": "此组件旨在标记由生成式 AI 生成的内容。建议将其置于通过这些方法生成的对象的最顶层。这样, 在保存物品时以及在包含这些组件的情况下保存世界时, 都会自动添加标签, 从而能够对这些内容进行筛选。",
-
+        "Inspector.AI_GeneratedContent.Info": "此组件用于标记由生成式 AI 生成的内容。建议将其放在通过这些方式生成的对象的根对象（即最上层的父级对象）上。当该物品被保存到库存时，会自动添加标签；当世界在包含这些组件的情况下保存时，同样会添加标签。这些自动添加的标签可让用户对此类内容进行过滤。你还可以选择性地提供详细的使用说明。<br><br>有关此组件的使用细则和规定，请参阅我们的生成式 AI 披露政策。",
+        "Inspector.AI_GeneratedContent.OptionalDetails": "使用情况的补充说明（可选）",
+        "Inspector.HumanMadeContent.Info": "此组件将该对象层级（该对象及其所有子级）标记为经认证的人类创作，未使用生成式 AI 技术。有关此标签的使用细则和规定，请参阅我们的生成式 AI 披露政策。当它位于被保存物品的根对象上时，会生成自动标签，以便进行过滤和搜索。",
+        
         "Inspector.ParticleSystem.BasicInfo": "粒子: {count}, 帧率: {fps}, 模拟时间: {time}, 提交时间: {renderSubmitTime}, 渲染分配: {allocationCount}",
         "Inspector.ParticleSystem.TrailInfo": "尾迹: {trailCount} (容量: {trailCapacity}), 尾迹点容量: {trailPointCapacity}, 分配: {allocationCount}",
 
@@ -2554,6 +2606,8 @@
         "Inspector.Wizard.UnpackTexture": "解包纹理",
 
         "Inspector.Error": "<color=hero.red>发生错误！ 请检查日志。</color>",
+
+        "Inspector.FABRIK_Chain.ResetEffectors": "将效应器重置为初始姿态",
 
         "UserInspector.Title": "玩家检查器",
 
