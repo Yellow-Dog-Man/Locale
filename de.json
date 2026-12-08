@@ -312,6 +312,30 @@
         "World.Detail.Tags": "Tags",
         "World.Detail.ActionsHeader": "Aktionen:",
 
+        "World.Detail.AI_Use": "Verwendung von KI",
+        "World.Detail.AI_Use.HumanMade": "Bestätigt von Menschen gemacht",
+        "World.Detail.AI_Use.NoneSpecified": "Keine Angaben",
+        "World.Detail.AI_Use.GeneralUse": "Es wurde generative KI eingesetzt (ohne Angabe von Einzelheiten)",
+        "World.Detail.AI_Use.GeneralUseModeration": "Der Einsatz generativer KI wurde gemeldet",
+        "World.Detail.AI_Use.Translation": "KI Übersetzungen",
+        "World.Detail.AI_Use.LiveInteraction": "Beinhaltet direkte Interaktionen mit generativer KI",
+        "World.Detail.AI_Use.Tools": "Verwendete KI Werkzeuge",
+        "World.Detail.AI_Use.Description": "Beschreibung der Verwendung",
+        "World.Detail.AI_Use.HierarchyPercent": "Getaggte Hierarchie: {percent}",
+
+        "AI_ContentType.Text": "Text",
+        "AI_ContentType.Image": "Bild",
+        "AI_ContentType.Audio": "Audio",
+        "AI_ContentType.Video": "Video",
+        "AI_ContentType.Model": "Modelle",
+        "AI_ContentType.Scene": "Szene",
+        "AI_ContentType.Code": "Programmcode",
+
+        "AI_UsageLevel.None" : "Nichts",
+        "AI_UsageLevel.Concepts" : "Konzepte",
+        "AI_UsageLevel.Modifications" : "Änderungen",
+        "AI_UsageLevel.Generation" : "Generierung",
+
         "World.Category.Everything": "Alle",
         "World.Category.Featured": "Vorschläge",
         "World.Category.PublishedWorlds": "Veröffentlicht",
@@ -360,6 +384,7 @@
         "World.Filter.SubmittedToGroup": "Gruppe:",
         "World.Filter.Featured": "Nur Vorgestellte",
         "World.Filter.MyWorlds": "Meine Welten",
+        "World.Filter.GlobalFilters": "Nutze globale Filter",
         "World.Filter.SessionFiltering": "Sitzungsfilterung:",
         "World.Filter.MinimumUsers": "Minimale Anzahl Benutzer: <b>{n}</b>",
         "World.Filter.MinimumContacts": "Minimale Anzahl Kontakte: <b>{n}</b>",
@@ -1838,6 +1863,31 @@
         "Settings.LegacyFeatureSettings.PreserveLegacyReverbZoneHandling": "Alten Umgang mit Hallzonen beibehalten",
         "Settings.LegacyFeatureSettings.PreserveLegacyReverbZoneHandling.Description": "Wenn diese Option eingeschaltet ist, werden alle alten Audio-Inhalte mit aktiver Räumlichkeit automatisch Hallzonen ignorieren.<br><br>Das neue Audio-System Awwdio unterstützt im Gegensatz zum alten System Hallzonen-Effekte für räumliche Klänge, um die Immersion zu verbessern.<br><br>Wenn Sie dennoch das alte Verhalten beibehalten wollen, aktivieren Sie diese Einstellung und laden die alten Inhalte erneut. Wenn Sie dann die konvertierten alten Inhalte speichern, wird diese Auswahl fest übernommen und kann danach nur noch manuell geändert werden.",
 
+
+        "Settings.AI_FilteringSettings": "Filterung von Inhalten von Generativer KI",
+        "Settings.AI_FilteringSettings.FilterGenerativeAI": "Inhalte von Generativer KI filtern",
+        "Settings.AI_FilteringSettings.FilterGenerativeAI.Description": "Wenn dies angeschaltet ist, werden Inhalte, die mit den Tags der Generativen KI veröffentlicht wurden, aus der Standartliste herausgefiltert.<br><br>Dies betrifft keine Inhalte, die live in Sitzungen zu sehen sind.<br><br>Nach dem Einschalten dieser Option können Sie die Filterung genauer einstellen.",
+        "Settings.AI_FilteringSettings.AllowWhenHierarchyPercentIsBelow": "Erlauben bei unterschrittenen Hierarchie %",
+        "Settings.AI_FilteringSettings.AllowWhenHierarchyPercentIsBelow.Description": "Wenn die Inhalte Angaben zum Anteil der Verwendung von generativer KI enthalten, können Sie die Auflistung erlauben, wenn die gesamte Nutzung unter dieser Prozentzahl liegt.<br><br>Dies hat Vorrang gegenüber den weiteren Filtern weiter unten - es erlaubt, Inhalte unabhängig vom Typ der Nutzung anzuzeigen, oder auch ohne angegebene spezifische Nutzungsdetails zu filtern.",
+        "Settings.AI_FilteringSettings.AllowTranslation": "Erlaube Übersetzung",
+        "Settings.AI_FilteringSettings.AllowTranslation.Description": "Erlaube Auflistung von Inhalten, wenn generative KI speziell zur Übersetzung verwendet wurde",
+        "Settings.AI_FilteringSettings.AllowLiveInteraction": "Erlaube direkte Interaktionen",
+        "Settings.AI_FilteringSettings.AllowLiveInteraction.Description": "Erlaube Auflistung von Inhalten, die direkte Interaktionen mit generativen KI-Systemen beinhalten",
+        "Settings.AI_FilteringSettings.AllowTextUsageLevel": "Maximal erlaubter Verwendungsgrad bei Texten",
+        "Settings.AI_FilteringSettings.AllowTextUsageLevel.Description": "Alle Textinhalte, bei denen der Verwendungsgrad generativer KI bei oder unter diesem Niveau liegt.",
+        "Settings.AI_FilteringSettings.AllowImageUsageLevel": "Maximal erlaubter Verwendungsgrad bei Bildern",
+        "Settings.AI_FilteringSettings.AllowImageUsageLevel.Description": "Alle Bildinhalte, bei denen der Verwendungsgrad generativer KI bei oder unter diesem Niveau liegt.",
+        "Settings.AI_FilteringSettings.AllowAudioUsageLevel": "Maximal erlaubter Verwendungsgrad bei Audio",
+        "Settings.AI_FilteringSettings.AllowAudioUsageLevel.Description": "Alle Audioinhalte, bei denen der Verwendungsgrad generativer KI bei oder unter diesem Niveau liegt.",
+        "Settings.AI_FilteringSettings.AllowVideoUsageLevel": "Maximal erlaubter Verwendungsgrad bei Videos",
+        "Settings.AI_FilteringSettings.AllowVideoUsageLevel.Description": "Alle Videoinhalte, bei denen der Verwendungsgrad generativer KI bei oder unter diesem Niveau liegt.",
+        "Settings.AI_FilteringSettings.AllowModelUsageLevel": "Maximal erlaubter Verwendungsgrad bei 3D Modellen",
+        "Settings.AI_FilteringSettings.AllowModelUsageLevel.Description": "Alle 3D-Modell-Inhalte, bei denen der Verwendungsgrad generativer KI bei oder unter diesem Niveau liegt.",
+        "Settings.AI_FilteringSettings.AllowSceneUsageLevel": "Maximal erlaubter Verwendungsgrad bei Szenen und Objekten",
+        "Settings.AI_FilteringSettings.AllowSceneUsageLevel.Description": "Alle Szenen und Objekte (Hierarchien und Komponenten), bei denen der Verwendungsgrad generativer KI bei oder unter diesem Niveau liegt.",
+        "Settings.AI_FilteringSettings.AllowCodeUsageLevel": "Maximal erlaubter Verwendungsgrad bei Programmcode",
+        "Settings.AI_FilteringSettings.AllowCodeUsageLevel.Description": "Alle Programmcode-Inhalte, bei denen der Verwendungsgrad generativer KI bei oder unter diesem Niveau liegt.",
+
         "Settings.TwitchInterfaceSettings.ChannelName": "Twitch Kanalname",
         "Settings.TwitchInterfaceSettings.ChannelName.Description": "Dies stellt den standard Twitch Kanalnamen für das Twitch Chat-Panel im Kamerasteuerungs-Panel ein. Dies wird meistens von Twitch Streamern verwendet, die ihren Twitch Chat sehen möchten.",
 
@@ -2503,9 +2553,11 @@
         "Inspector.GrabbableSaveBlock.Warning": "<color=red><size=125%>WARNUNG!</size></color><br>Diese Komponente ist kein Sicherheitssystem oder Diebstahlschutz. Sie ist für Situationen bestimmt, in denen die einfachen Speichermöglichkeiten aus Designgründen oder zum Erhalt des Spielerlebnisses blockiert werden sollen. Sie kann einfach umgangen werden, und wir werden die Sicherheit in keinem Fall verbessern.",
 
         "Inspector.NewSystem.Warning": "<color=red><size=125%>WARNUNG!</size></color><br> Diese Komponente ist Teil eines neu hinzugefügten Systems, das sich noch in der Entwicklung befindet. Sie können es gerne schon ausprobieren, aber beachten Sie, dass wir möglicherweise noch Änderungen daran vornehmen werden, und Sie dann Ihre Inhalte anpassen müssen.<br><br>Wenn Ihre Inhalte langfristig kompatibel bleiben sollen, nutzen Sie diese Komponente erst, wenn dieser Hinweis entfernt worden ist.",        
-        
-        "Inspector.AI_GeneratedContent.Info": "Diese Komponente soll von generativer KI erzeugte Inhalte markieren. Es wird empfohlen, sie an der Wurzel der Objekte zu platzieren, die mit diesen Methoden generiert werden. Wenn diese Komponenten vorhanden sind, werden beim Speichern des Objektes oder der Welt Tags hinzugefügt, wodurch diese Inhalte gefiltert werden können.",
-        
+
+        "Inspector.AI_GeneratedContent.Info": "Diese Komponente soll von generativer KI erzeugte Inhalte markieren. Wir empfehlen, sie an der Wurzel der Objekte zu platzieren, die mit diesen Methoden generiert wurden. Wenn diese Komponenten vorhanden sind, werden beim Speichern des Objektes ins Inventar automatisch Tags hinzugefügt. Auch wenn eine Welt gespeichert wird und diese Komponente präsent ist, werden die Tags hinzugefügt. Diese automatischen Tags erlauben die Filterung der Inhalte durch den Benutzer. Sie können optional auch zusätzliche Details zur Verwendung von KI angeben.<br><br>Für die genauen Einzelheiten und Regeln zur Verwendung dieser Komponente lesen Sie bitte unsere Richtlinie zur Verwendung von generativer KI ('Generative AI disclosure policy').",
+        "Inspector.AI_GeneratedContent.OptionalDetails": "Optionale Verwendungsdetails",
+        "Inspector.HumanMadeContent.Info": "Diese Komponente dient als Kennzeichnung und Bestätigung dafür, dass die Inhalte dieser Hierarchie von einem Menschen ohne Verwendung von generativer KI geschaffen wurden. Für die genauen Einzelheiten und Regeln zur Verwendung dieser Kennzeichnung lesen Sie bitte unsere Richtlinie zur Verwendung von generativer KI ('Generative AI disclosure policy'). Wenn diese Kennzeichnung an der Wurzel des gespeicherten Objektes angebracht ist, wird automatisch ein Tag angelegt, um das Filtern und Suchen zu ermöglichen.",
+
         "Inspector.ParticleSystem.BasicInfo": "Partikel: {count}, FPS: {fps}, Simulationszeit: {time}, Submit-Zeit: {renderSubmitTime}, Render-Allokationen: {allocationCount}",
         "Inspector.ParticleSystem.TrailInfo": "Spuren: {trailCount} (Kapazität: {trailCapacity}), Spur-Punkt Kapazität: {trailPointCapacity}, Allokationen: {allocationCount}",
 
@@ -2555,6 +2607,8 @@
         "Inspector.Wizard.UnpackTexture": "Textur entpacken",
 
         "Inspector.Error": "<color=hero.red>Fehler! Prüfen Sie die Logfiles.</color>",
+
+        "Inspector.FABRIK_Chain.ResetEffectors": "Effektoren auf Anfangspositionen zurücksetzen",
 
         "UserInspector.Title": "Benutzerinspektor",
 
