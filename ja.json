@@ -309,6 +309,30 @@
 
         "World.Detail.Tags": "タグ",
         "World.Detail.ActionsHeader": "アクション:",
+  
+        "World.Detail.AI_Use": "AI使用状況",
+        "World.Detail.AI_Use.HumanMade": "人間制作認定",
+        "World.Detail.AI_Use.NoneSpecified": "指定なし",
+        "World.Detail.AI_Use.GeneralUse": "生成AIが使用されています（詳細未記載）",
+        "World.Detail.AI_Use.GeneralUseModeration": "生成AIの使用が報告されています",
+        "World.Detail.AI_Use.Translation": "AI翻訳",
+        "World.Detail.AI_Use.LiveInteraction": "生成AIとのリアルタイムなやり取りを含む",
+        "World.Detail.AI_Use.Tools": "使用されたAIツール",
+        "World.Detail.AI_Use.Description": "使用内容の説明",
+        "World.Detail.AI_Use.HierarchyPercent": "タグ付けされた階層: {percent}",
+
+        "AI_ContentType.Text": "テキスト",
+        "AI_ContentType.Image": "画像",
+        "AI_ContentType.Audio": "音声",
+        "AI_ContentType.Video": "動画",
+        "AI_ContentType.Model": "モデル",
+        "AI_ContentType.Scene": "シーン",
+        "AI_ContentType.Code": "コード",
+
+        "AI_UsageLevel.None": "なし",
+        "AI_UsageLevel.Concepts": "コンセプト案",
+        "AI_UsageLevel.Modifications": "改変",
+        "AI_UsageLevel.Generation": "生成",
 
         "World.Category.Everything": "全てのワールド",
         "World.Category.Featured": "注目ワールド",
@@ -358,6 +382,7 @@
         "World.Filter.SubmittedToGroup": "グループに送信:",
         "World.Filter.Featured": "「注目」のみ",
         "World.Filter.MyWorlds": "自分のワールド",
+        "World.Filter.GlobalFilters": "グローバルフィルターを使用",
         "World.Filter.SessionFiltering": "フィルター設定:",
         "World.Filter.MinimumUsers": "ユーザーが「<b>{n}</b>」人以上いるセッション",
         "World.Filter.MinimumContacts": "フレンドが「<b>{n}</b>」人以上いるセッション",
@@ -1817,6 +1842,29 @@
         "Settings.LegacyFeatureSettings.PreserveLegacyReverbZoneHandling": "レガシーのリバーブゾーン処理を維持",
         "Settings.LegacyFeatureSettings.PreserveLegacyReverbZoneHandling.Description": "オンにすると、立体化が有効になっている従来のオーディオコンテンツでは、以前の制限を維持するためにリバーブゾーンが自動的に無効になります。<br><br>この設定をオンにして、レガシーコンテンツを再度読み込んでください。一度、変換したレガシーコンテンツを保存すると、選択内容が「固定」され、後で手動で変更する必要があります。",
 
+		"Settings.AI_FilteringSettings": "生成AIコンテンツのフィルタリング",
+        "Settings.AI_FilteringSettings.FilterGenerativeAI": "生成AIコンテンツをフィルタリング",
+        "Settings.AI_FilteringSettings.FilterGenerativeAI.Description": "有効にすると、生成AIタグ付きで公開されたコンテンツがデフォルトの一覧で非表示になります。<br><br>セッション内で直接表示されるコンテンツには影響しません。<br><br>有効にすると、フィルタリングをカスタマイズして特定の用途のコンテンツを一覧に表示できるようになります。",
+        "Settings.AI_FilteringSettings.AllowWhenHierarchyPercentIsBelow": "階層の割合がこの値未満の場合は許可",
+        "Settings.AI_FilteringSettings.AllowWhenHierarchyPercentIsBelow.Description": "階層全体のうち生成AIで制作された割合が示されているコンテンツについて、合計の使用割合がこのパーセンテージ未満であれば一覧への表示を許可できます。<br><br>この設定は下記の他のフィルターよりも優先され、具体的な使用状況の内容や記載の有無にかかわらず、コンテンツの一覧表示を許可します。",
+        "Settings.AI_FilteringSettings.AllowTranslation": "翻訳を許可",
+        "Settings.AI_FilteringSettings.AllowTranslation.Description": "翻訳用途で生成AIが使用されたコンテンツの一覧表示を許可します。",
+        "Settings.AI_FilteringSettings.AllowLiveInteraction": "リアルタイムなやり取りを許可",
+        "Settings.AI_FilteringSettings.AllowLiveInteraction.Description": "生成AIシステムとのリアルタイムなやり取りを含むコンテンツの一覧表示を許可します。",
+        "Settings.AI_FilteringSettings.AllowTextUsageLevel": "テキストで許可する最大使用レベル",
+        "Settings.AI_FilteringSettings.AllowTextUsageLevel.Description": "生成AIの関与がこのレベル以下のテキストコンテンツを許可します。",
+        "Settings.AI_FilteringSettings.AllowImageUsageLevel": "画像で許可する最大使用レベル",
+        "Settings.AI_FilteringSettings.AllowImageUsageLevel.Description": "生成AIの関与がこのレベル以下の画像コンテンツを許可します。",
+        "Settings.AI_FilteringSettings.AllowAudioUsageLevel": "音声で許可する最大使用レベル",
+        "Settings.AI_FilteringSettings.AllowAudioUsageLevel.Description": "生成AIの関与がこのレベル以下の音声コンテンツを許可します。",
+        "Settings.AI_FilteringSettings.AllowVideoUsageLevel": "動画で許可する最大使用レベル",
+        "Settings.AI_FilteringSettings.AllowVideoUsageLevel.Description": "生成AIの関与がこのレベル以下の動画コンテンツを許可します。",
+        "Settings.AI_FilteringSettings.AllowModelUsageLevel": "3Dモデルで許可する最大使用レベル",
+        "Settings.AI_FilteringSettings.AllowModelUsageLevel.Description": "生成AIの関与がこのレベル以下の3Dモデルコンテンツを許可します。",
+        "Settings.AI_FilteringSettings.AllowSceneUsageLevel": "シーン・オブジェクトで許可する最大使用レベル",
+        "Settings.AI_FilteringSettings.AllowSceneUsageLevel.Description": "生成AIの関与がこのレベル以下のシーンやオブジェクト（階層およびコンポーネント）を許可します。",
+        "Settings.AI_FilteringSettings.AllowCodeUsageLevel": "コードで許可する最大使用レベル",
+        "Settings.AI_FilteringSettings.AllowCodeUsageLevel.Description": "生成AIの関与がこのレベル以下のコードを許可します。",
         "Settings.TwitchInterfaceSettings.ChannelName": "Twitchチャンネル名",
         "Settings.TwitchInterfaceSettings.ChannelName.Description": "カメラコントロールパネルのTwitchチャットパネルの標準のTwitchチャンネル名を設定できます。主にTwitch配信者が自分のTwitchチャットを見たい場合に使用します。",
 
@@ -2457,8 +2505,10 @@
 
         "Inspector.NewSystem.Warning": "<color=red><size=125%>警告！</size></color><br> このコンポーネントは、新たに追加されたシステムの一部であり、現在も開発中です。ぜひお試しください。ただし、今後互換性を損なう変更が行われる可能性があり、その場合はコンテンツの修正が必要になります。<br><br>このコンポーネントを使用し、作成したコンテンツの長期的な互換性を確保したい場合は、この通知が削除されるまでお待ちください。",
 
-        "Inspector.AI_GeneratedContent.Info": "このコンポーネントは、生成AIによって生成されたコンテンツにフラグを立てることを目的としています。生成AIを用いて作成したオブジェクトのルートに配置することを推奨します。これにより、アイテムが保存された際や、このコンポーネントが存在する状態でワールドが保存された際に自動的にタグが追加され、そのAI生成コンテンツをフィルタリングできるようになります。",
-
+        "Inspector.AI_GeneratedContent.Info": "このコンポーネントは、　生成AIによって生成されたコンテンツにフラグを立てることを目的としています。　生成AIを用いて作成したオブジェクトのルートに配置することを推奨します。　これにより、　アイテムが保存された際や、　このコンポーネントが存在する状態でワールドが保存された際に自動的にタグが追加され、　そのAI生成コンテンツをフィルタリングできるようになります。　任意で詳細な使用情報を記載することもできます。<br><br>このコンポーネントの使用に関する詳細やルールについては、　生成AI開示ポリシーを参照してください。",
+        "Inspector.AI_GeneratedContent.OptionalDetails": "使用状況の詳細（任意）",
+        "Inspector.HumanMadeContent.Info": "このコンポーネントは、 生成AI技術を使用せずに制作された 「人間制作認定」 の階層としてフラグを立てます。 このタグの使用に関する詳細やルールについては、 生成AI開示ポリシーを参照してください。 保存するアイテムのルートに配置されていると、フィルタリングや検索ができるように自動タグが追加されます。",
+        
         "Inspector.ParticleSystem.BasicInfo" : "Particles: {count}, FPS: {fps}, Simulation Time: {time}, Submit Time: {renderSubmitTime}, Render allocations: {allocationCount}",
         "Inspector.ParticleSystem.TrailInfo" : "Trails: {trailCount} (capacity: {trailCapacity}), Trail Point Capacity: {trailPointCapacity}, Allocations: {allocationCount}",
 
