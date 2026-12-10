@@ -4,7 +4,7 @@
         "Frooxius",
         "rampa_3",
         "Chundelac",
-        "Vassterak"
+        "Vasterak"
     ],
     "messages": {
         "General.OK": "OK",
@@ -118,9 +118,12 @@
         "Interaction.SaveAsScreenshot": "Uložit jako screenshot",
         "Interaction.ExportScreenshot": "Exportovat screenshot",
         "Interaction.ImportFile": "Importovat Soubor",
+        "Interaction.SaveAsVideo": "Uložit jako video",
+        "Interaction.ExportVideo": "Exportovat video",
         "Interaction.ExportFile": "Exportovat Soubor",
         "Interaction.CopyLink": "Kopírovat odkaz",
         "Interaction.CopyImage": "Kopírovat obrázek",
+        "Interaction.CopyVideo": "Kopírovat video",
 
         "Inventory.OpenWorld": "Otevřít svět",
         "Inventory.Equip": "Nasadit",
@@ -650,11 +653,11 @@
         "Session.Tab.Users": "Uživatelé",
         "Session.Tab.Permissions": "Práva",
 
-        "Session.Permission.Anonymous": "Výchozí anonym:",
-        "Session.Permission.Vistor": "Výchozí návštěvník:",
-        "Session.Permission.Contact": "Výchozí kontakt:",
-        "Session.Permission.Host": "Výchozí host:",
-        "Session.Permission.PermissionOverrideCount": "Počet uživatelů s individuálními právy: {n,select, -1 {---} other {{n}}}",
+        "Session.Permission.Anonymous": "Výchozí pro anonymy:",
+        "Session.Permission.Vistor": "Výchozí pro návštěvníky:",
+        "Session.Permission.Contact": "Výchozí pro kontakty:",
+        "Session.Permission.Host": "Výchozí pro hostitele:",
+        "Session.Permission.PermissionOverrideCount": "Individuální práva: {n,select, -1 {---} other {{n}}}",
         "Session.Permission.ClearOverrides": "Smazat individuální práva",
 
         "Session.JoinVerifier.EnableHeader" : "Aktivovat vlastní ověřovač žádostí o připojení?",
@@ -1278,6 +1281,8 @@
         "CameraControl.MirrorToDisplay": "Poslat na monitor",
         "CameraControl.TakePhoto": "Vyfotit",
         "CameraControl.Take360Photo": "Vyfotit 360°",
+        "CameraControl.StartRecording": "Nahrát<sup><color=hero.red>BETA",
+        "CameraControl.StopRecording": "Zastavit nahrávání",
 
         "CameraControl.Mode.SmoothPOV": "Stabilizovaný pohled 1. osoby",
         "CameraControl.Mode.ThirdPerson": "Pohled třetí osoby",
@@ -1285,6 +1290,7 @@
         "CameraControl.Mode.World": "Statická ve světě",
         "CameraControl.Mode.Manual": "Manuální režim",
 
+        "CameraControl.Settings.Vertical": "Svisle",
         "CameraControl.Settings.AvoidOcclusion": "Zamezit zakrytí zdmi",
         "CameraControl.Settings.KeepInWorldspace": "Držet v kořenu světa",
         "CameraControl.Settings.MovementWobble": "Mírný náhodný pohyb",
@@ -1544,6 +1550,8 @@
         "Settings.MediaPrivacySettings.MediaMetadataOptOut.Description": "Pokud tuto funkci zapnete, nebudete zahrnuti v metadatech v pořízených médiích (obvykle virtuálních fotografiích a zvukových klipech). V těchto mediálních souborech se sice budete stále objevovat, ale spolu s nimi nebudou uloženy žádné informace, jako je vaše uživatelské ID nebo poloha ve scéně.\n\nPokud zjistíte, že někteří uživatelé upravují své klienty tak, aby tuto možnost odhlášení ignorovaly, nahlaste je prosím moderátorskému týmu, protože to se dá považovat za formu obtěžování.",
         "Settings.MediaPrivacySettings.HideInScreenshots": "Nezobrazovat mě na screenshotech",
         "Settings.MediaPrivacySettings.HideInScreenshots.Description": "Pokud je tato funkce zapnutá, nebudete se objevovat na screenshotech pořízených přímo ve hře.\n\n<color=hero.red>DŮLEŽITÉ:</color> Upozorňujeme, že se to netýká kamer v reálném čase, snímků obrazovky pořízených mimo hru ani záznamů pořízených jinými způsoby přímo ve hře, které mohou být součástí herní mechaniky.",
+        "Settings.MediaPrivacySettings.HideInVideos": "Nezobrazovat mě ve videích",
+        "Settings.MediaPrivacySettings.HideInVideos.Description": "Pokud je tato funkce zapnutá, nebudete vidět, ani slyšet na videích nahraných ve hře.\n\n<color=hero.red>DŮLEŽITÉ:</color> Upozorňujeme, že se to netýká videí, která jsou pořízena mimo hru anebo záznamy pořízené jinými metodami přímo ve hře, které mohou být součástí herní mechaniky.",
 
         "Settings.MediaPrivacySettings.StripImageFileMetadata": "Při importu obrázku odstranit metadata",
         "Settings.MediaPrivacySettings.StripImageFileMetadata.Description": "Je-li tato funkce zapnutá, odstraní metadata z obrázků při <b>importu</b>.\n\nZahrnuje EXIF, integrované komentáře, IPTC, XMP, a GEOTIFF metadata.\n\nToto také odstraní veškerá polohová data (například GPS)  zahrnutá v metadatech.\n\n<b>Nevztahuje</b> se soubory importované pomocí volby \"Nezpracovaný Soubor\".",
@@ -1955,6 +1963,15 @@
 
         "Settings.PhotoCaptureSettings.FingerGestureEnabled": "Snímky pomocí gesty prstů",
         "Settings.PhotoCaptureSettings.FingerGestureEnabled.Description": "Je-li tato funkce zapnutá, můžete ve hře rychle pořizovat snímky tak, že prsty vytvoříte rámeček a poté ohnete jeden z ukazováčků.",
+        "Settings.PhotoCaptureSettings.SpawnPhotos": "Spawnout fotografie",
+        "Settings.PhotoCaptureSettings.SpawnPhotos.Description": "Je-li tato funkce zapnutá, všechny pořízené fotografie se automaticky objeví ve hře, pokud k tomu máte oprávnění.<br><br>Tuto funkci vypněte, pokud chcete zabránit spawnování fotografií ve hře. Fotografie se stále budou automaticky ukládat a exportovat do složky dokumenty.",
+        "Settings.PhotoCaptureSettings.SpawnVideos": "Spawnout videa",
+        "Settings.PhotoCaptureSettings.SpawnVideos.Description": "Je-li tato funkce zapnutá, všechna pořízená videa se automaticky objeví ve hře, pokud k tomu máte oprávnění.<br><br>Tuto funkci vypněte, pokud chcete zabránit spawnování videí ve hře. Videa se stále budou automaticky ukládat a exportovat do složky dokumenty.",
+        "Settings.PhotoCaptureSettings.VideoRecording": "Nahrávání videa<sup><color=hero.red>BETA",
+        "Settings.PhotoCaptureSettings.VideoRecording.Description": "Je-li tato funkce zapnutá, krátkým podržením gesta pro pořízení časovaného snímku spustíte místo toho nahrávání videa. Funkce je momentálně ve fázi BETA a nemusí fungovat správně. Prosím, nahlaste případné problémy na náš GitHub!",
+        "Settings.PhotoCaptureSettings.VideoRecordingStabilization": "Stabilizace videa",
+        "Settings.PhotoCaptureSettings.VideoRecordingStabilization.Description": "Použijte tuto funkci ke stabilizaci (vyhlazení) videa a zorného pole (FOV) pořízeného pomocí gesta snímání. Čím vyšší hodnota, tím více vyhlazení, ale o to pomalejší bude reakce na vaše pohyby.",
+
         "Settings.PhotoCaptureSettings.NormalCaptureResolution": "Rozlišení snímků",
         "Settings.PhotoCaptureSettings.NormalCaptureResolution.Description": "Toto nastavuje rozlišení běžných snímků pořízených pomocí gest prstem nebo klávesové zkratky. Zpracování snímků s vyšším rozlišením zabere více času a zabere více místa v úložišti, ale poskytne vyšší detaily.",
         "Settings.PhotoCaptureSettings.TimerCaptureResolution": "Rozlišení časovaného snímku",
@@ -1981,6 +1998,18 @@
         "Settings.PhotoCaptureSettings.AlwaysHideNameplates.Description": "Tuto funkci zapněte, pokud chcete, aby se na vašich snímcích nikdy nezobrazovaly jmenovky uživatelů. Toto nastavení je nezávislé na aktuální viditelnosti jmenovek a vždy zajistí, že budou na pořízených fotografiích skryty.",
         "Settings.PhotoCaptureSettings.AlwaysHideGizmos": "Vždy skrývat gizma",
         "Settings.PhotoCaptureSettings.AlwaysHideGizmos.Description": "Zapněte tuto funkci pokud chcete skrýt všechna vývojářská gizma ve vašich snímcích. To může pomoci v případech, kde chcete pořídit čisté snímky i v případě že někdo něco edituje. Inspektory a ProtoFlux zůstanou viditelné.",
+
+        "Settings.VideoCaptureSettings": "Nastavení záznamu videa",
+        "Settings.VideoCaptureSettings.VideoBitrateMbps": "Datový tok videa v Mbps",
+        "Settings.VideoCaptureSettings.VideoBitrateMbps.Description": "Datový tok (bitrate) použitý při enkódování videozáznamu. Vyšší datový tok přinese lepší kvalitu obrazu, ale také větší soubory.",
+        "Settings.VideoCaptureSettings.AudioBitrateKbps": "Datový tok audia v Kbps",
+        "Settings.VideoCaptureSettings.AudioBitrateKbps.Description": "Datový tok (bitrate) použitý při enkódování zvukové stopy pro videozáznam. Vyšší datový tok přinese lepší kvalitu zvuku, ale mírně zvětší velikost souboru.",
+        "Settings.VideoCaptureSettings.Resolution": "Rozlišení",
+        "Settings.VideoCaptureSettings.Resolution.Description": "V jakém rozlišení nahrávat videa. Toto také nastavuje rozlišení náhledu kamery při streamování<br><br><color=hero.red>UPOZORNĚNÍ:</color> Rozlišení nad 1080p může být v současné době příliš náročné. Používejte s opatrností.",
+        "Settings.VideoCaptureSettings.UseHardwareEncoding": "Používat hardwarovou akceleraci",
+        "Settings.VideoCaptureSettings.UseHardwareEncoding.Description": "Pokud je tato funkce zapnutá, bude se ke kódování videa používat hardwarový enkodér, je-li k dispozici, což může přinést lepší výkon.<br><br>Při vypnutí této funkce se bude vždy používat softwarový kodér.<br><br>Tuto funkci vypněte, pokud máte potíže s hardwarovým enkodérem nebo pokud dáváte přednost kvalitě softwarového kodéru.",
+        "Settings.VideoCaptureSettings.UseExtraIOBuffering": "Alokovat extra vyrovnávací paměť (IO buffering)",
+        "Settings.VideoCaptureSettings.UseExtraIOBuffering.Description": "Je-li tato funkce zapnutá, bude při nahrávání videa vždy použita extra vyrovnávací paměť pro IO operace. Pokud se vám nahraná videa přehrávají trhaně, zkuste tuto funkci zapnout.<br><br>Poznámka: Pokud je zjištěno, že výstupní je soubor je ukládán na HDD a nikoliv na SSD, je tato funkce automaticky použita.",
 
         "Settings.DesktopRenderSettings.FieldOfView": "Zorné pole (FOV)",
         "Settings.DesktopRenderSettings.FieldOfView.Description": "Tuto funkci použijte k nastavení zorného pole (FOV) v režimu plochy. Vyšší hodnoty vám poskytnou širší záběr, avšak na úkor většího zkreslení po stranách pořízeného snímku.",
@@ -3900,7 +3929,7 @@
         "Help.About.Badges.Yearly": "Ročníky",
         "Help.About.Badges.Account": "Účet",
         "Help.About.Badges.Hosting": "Hostování",
-        "Help.About.Badges.Misc": "Různé",
+        "Help.About.Badges.Misc": "Ostatní",
 
         "Help.About.Badges.StaffAndVolunteers.PlatformTeam": "{appName} tým",
         "Help.About.Badges.StaffAndVolunteers.PlatformTeam.Content": "Zaměstnanec, který se podílí na tvorbě {appName}.",
