@@ -92,6 +92,10 @@ optional arguments:
   --lang lang_path  The path to the LANG.json locale file to clean.
   --out out_path    The path to save the formatted file.
 ```
+### Generative AI contribution policy
+Any contributions to this repo must follow our official generative AI policies available here: https://policies.resonite.com/GenerativeAI
+
+Please note that this means that all final submitted translations must be human translated.
 
 ## Do's and Don'ts
 - Make sure the .json locale file is UTF8 encoded
