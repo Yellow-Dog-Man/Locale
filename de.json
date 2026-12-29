@@ -405,6 +405,11 @@
         "World.Edit.AccessPublic": "Jeder (öffentlich)",
         "World.Edit.ReadOnly": "Schreibgeschützt",
 
+        "Notice.AI.Title" : "KI Markierungsregeln & Filteroptionen",
+        "Notice.AI.Description" : "Wir entschuldigen uns für diese Unterbrechung, aber wir möchten Ihnen eine wichtige Neuerung vorstellen.<br><br>Seit Sie sich das letzte Mal angemeldet haben, haben wir KI-Markierungsregeln eingeführt. Den vollständigen Text können Sie hier lesen <color=hero.cyan>{policyUrl}</color>, aber hier ist eine kurze Übersicht:<br><br><color=hero.yellow><b>Falls Sie Inhalte über offizielle Resonite-Kanäle veröffentlichen</b></color> und Sie wissen, dass Sie generative KI verwendet haben, oder Sie Inhalte verwendet haben, die selbst mit generativer KI erstellt wurden, bitten wir Sie, die entsprechenden Tags anzubringen. Dies betrifft nur Inhalte, die nach dem Inkrafttreten dieser Regeln veröffentlicht oder aktualisiert werden, alte Inhalte müssen nicht markiert werden. Es sollte nicht mehr als 1 bis 2 Minuten Ihrer Zeit nötig sein, um diese Regel einzuhalten.<br><br><color=hero.yellow><b>Falls Sie generative KI-Inhalte filtern möchten</b></color> können Sie globale Filter in Ihren Optionen einstellen. Es sind auch feinere Filtereinstellungen verfügbar, um entsprechend markierte Inhalte zu filtern. Ihre Einstellungen können Sie jederzeit ändern.<br><br>Falsch markierte Inhalte können Sie mit aussagekräftigen Beweisen hier melden <color=hero.cyan>{moderationUrl}</color> <color=hero.orange>Belästigung von Nutzern werden wir nicht tolerieren.</color><br><br>Wir bei Resonite legen Wert darauf, dass jeder Nutzer für sich selbst entscheiden kann, wie er die Plattform nutzt - hinsichtlich der verwendeten Werkzeuge oder der Inhalte, die er konsumiert. Wir sind davon überzeugt, dass dieses Vorgehen hilft, diese Freiheit in unserem gemeinsamen Miteinander zu erhalten.<br><br>Danke für Ihr Verständnis und Ihre Gedult, während wir mit Hilfe Ihrer vielen Kommentare und Rückmeldungen aus der Community diese Regeln ausgearbeitet haben.",
+        "Notice.AI.Close" : "Schließen und nicht wieder anzeigen",
+        "Notice.AI.OpenSettings" : "Filter jetzt einstellen",
+
         "Tools.AvatarCreator": "Avatar-Assistent",
         "Tools.FullBodyCalibrator": "Ganzkörper- / Avatar-Kalibrator",
         "Tools.CameraStreaming": "Kamera / Streaming",
@@ -1870,9 +1875,9 @@
         "Settings.AI_FilteringSettings.AllowWhenHierarchyPercentIsBelow": "Erlauben bei unterschrittenen Hierarchie %",
         "Settings.AI_FilteringSettings.AllowWhenHierarchyPercentIsBelow.Description": "Wenn die Inhalte Angaben zum Anteil der Verwendung von generativer KI enthalten, können Sie die Auflistung erlauben, wenn die gesamte Nutzung unter dieser Prozentzahl liegt.<br><br>Dies hat Vorrang gegenüber den weiteren Filtern weiter unten - es erlaubt, Inhalte unabhängig vom Typ der Nutzung anzuzeigen, oder auch ohne angegebene spezifische Nutzungsdetails zu filtern.",
         "Settings.AI_FilteringSettings.AllowTranslation": "Erlaube Übersetzung",
-        "Settings.AI_FilteringSettings.AllowTranslation.Description": "Erlaube Auflistung von Inhalten, wenn generative KI speziell zur Übersetzung verwendet wurde",
+        "Settings.AI_FilteringSettings.AllowTranslation.Description": "Erlaube Auflistung von Inhalten, wenn generative KI speziell zur Übersetzung verwendet wurde.",
         "Settings.AI_FilteringSettings.AllowLiveInteraction": "Erlaube direkte Interaktionen",
-        "Settings.AI_FilteringSettings.AllowLiveInteraction.Description": "Erlaube Auflistung von Inhalten, die direkte Interaktionen mit generativen KI-Systemen beinhalten",
+        "Settings.AI_FilteringSettings.AllowLiveInteraction.Description": "Erlaube Auflistung von Inhalten, die direkte Interaktionen mit generativen KI-Systemen beinhalten.",
         "Settings.AI_FilteringSettings.AllowTextUsageLevel": "Maximal erlaubter Verwendungsgrad bei Texten",
         "Settings.AI_FilteringSettings.AllowTextUsageLevel.Description": "Alle Textinhalte, bei denen der Verwendungsgrad generativer KI bei oder unter diesem Niveau liegt.",
         "Settings.AI_FilteringSettings.AllowImageUsageLevel": "Maximal erlaubter Verwendungsgrad bei Bildern",
