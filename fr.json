@@ -129,6 +129,7 @@
         "Interaction.ExportFile": "Exporter le fichier",
         "Interaction.CopyLink": "Copier le lien",
         "Interaction.CopyImage": "Copier l'image",
+        "Interaction.CopyVideo": "Copier la vidéo",
 
         "Inventory.OpenWorld": "Ouvrir le monde",
         "Inventory.Equip": "Équiper",
@@ -527,7 +528,7 @@
         "Register.InvalidPassword.Description": "Votre mot de passe doit avoir au moins 8 caractères, incluant un nombre et une lettre minuscule et une lettre majuscule.",
 
         "Register.InvalidPromoCode": "Code Promo invalide",
-        "Register.InvalidPromoCode.Description": "Le Code Promo que vous avez rensigné est invalide ! Vérifiez que vous l’avez saisi correctement. Le code est insensible à la casse.",
+        "Register.InvalidPromoCode.Description": "Le Code Promo que vous avez renseigné est invalide ! Vérifiez que vous l’avez saisi correctement. Le code est insensible à la casse.",
 
         "Register.ExpiredPromoCode": "Code Promo expiré",
         "Register.ExpiredPromoCode.Description": "Ce Code Promo n’est malheureusement plus actif. Vous pouvez en essayer un autre, ou le retirer.",
@@ -1286,6 +1287,8 @@
         "CameraControl.MirrorToDisplay": "Retour sur écran",
         "CameraControl.TakePhoto": "Photo",
         "CameraControl.Take360Photo": "Photo 360°",
+        "CameraControl.StartRecording": "Enregistrer<sup><color=hero.red>BETA",
+        "CameraControl.StopRecording": "Arrêter enregistrement",
 
         "CameraControl.Mode.SmoothPOV": "Point de vue fluide",
         "CameraControl.Mode.ThirdPerson": "Troisième personne",
@@ -1293,6 +1296,7 @@
         "CameraControl.Mode.World": "Monde",
         "CameraControl.Mode.Manual": "Manuel",
 
+        "CameraControl.Settings.Vertical": "Vertical",
         "CameraControl.Settings.AvoidOcclusion": "Éviter l'occlusion",
         "CameraControl.Settings.KeepInWorldspace": "Rester dans l'espace du monde",
         "CameraControl.Settings.MovementWobble": "Oscillation des mouvements",
@@ -1551,7 +1555,9 @@
         "Settings.MediaPrivacySettings.MediaMetadataOptOut": "Se retirer des métadonnées des photos",
         "Settings.MediaPrivacySettings.MediaMetadataOptOut.Description": "Quand activé, vous serez exclus des métadonnées contenues dans les médias (photos et clips audio). Vous apparaîtrez toujours dans les photos mais aucune information comme votre ID utilisateur ne sera présente dans le fichier.\n\nSi vous connaissez quelqu'un modifiant leur jeu pour passer outre cette option, veuillez le signaler à la modération.",
         "Settings.MediaPrivacySettings.HideInScreenshots": "Ne pas apparaître dans les photos",
-        "Settings.MediaPrivacySettings.HideInScreenshots.Description": "Si activé, vous n'apparaîtrez pas dans les photos capturées en jeu.\n\n<color=hero.red>IMPORTANT :</color> Notez que cette option n'affecte pas les caméras en temps réel et les photos prises en dehors du jeu.",
+        "Settings.MediaPrivacySettings.HideInScreenshots.Description": "Si activé, vous n'apparaîtrez pas dans les photos capturées en jeu.\n\n<color=hero.red>IMPORTANT :</color> Notez que cette option n'affecte pas les caméras en temps réel et les captures d’écran prises en dehors du jeu, ni les enregistrements effectués par d’autres méthodes en jeu qui pourraient par exemple faire partie des mécaniques d’un monde ou d’un objet.",
+        "Settings.MediaPrivacySettings.HideInVideos": "Ne pas apparaître dans les vidéos",
+        "Settings.MediaPrivacySettings.HideInVideos.Description": "Si activé, vous serez invisible et inaudible dans les vidéos enregistrées en jeu.\n\n<color=hero.red>IMPORTANT :</color> Notez que cette option n'affecte pas les caméras en temps réel et les captures d’écran prises en dehors du jeu, ni les enregistrements effectués par d’autres méthodes en jeu qui pourraient par exemple faire partie des mécaniques d’un monde ou d’un objet",
 
         "Settings.MediaPrivacySettings.StripImageFileMetadata": "Retirer les métadonnées de l'image à l'import",
         "Settings.MediaPrivacySettings.StripImageFileMetadata.Description": "Quand activé, retire les métadonnées des images à <b>l'import</b>.\n\nInclut les données EXIF, les commentaires, IPTC, XMP et GOTIFF.\n\nCela retirera aussi les données de localisation (comme GPS),\n\nNe concerne <b>PAS</b> les fichiers importés avec l'option \"En tant que fichier brut\".",
@@ -1963,8 +1969,15 @@
 
         "Settings.PhotoCaptureSettings.FingerGestureEnabled": "Geste de photo avec les doigts",
         "Settings.PhotoCaptureSettings.FingerGestureEnabled.Description": "Quand activé, vous pouvez prendre une photo rapidement dans un monde en faisant un geste de photo avec les doigts, puis en repliant un index.",
+        "Settings.PhotoCaptureSettings.SpawnPhotos": "Matérialiser les photos dans le monde",
+        "Settings.PhotoCaptureSettings.SpawnPhotos.Description": "Activez cette option pour que les photos que vous prenez apparaissent dans le monde. Si désactivé, les photos seront sauvegardées dans votre dossier Images et dans votre inventaire (si activé).",
+        "Settings.PhotoCaptureSettings.SpawnVideos": "Matérialiser les vidéos dans le monde",
+        "Settings.PhotoCaptureSettings.SpawnVideos.Description": "Activez cette option pour que les vidéos que vous prenez apparaissent dans le monde. Si désactivé, les vidéos seront sauvegardées dans votre dossier Vidéos et dans votre inventaire (si activé).",
         "Settings.PhotoCaptureSettings.VideoRecording": "Capture vidéo<sup><color=hero.red>BETA",
-        "Settings.PhotoCaptureSettings.VideoRecording.Description": "Si activé, quand vous maintiendrez brièvement le geste de photo avec retardateur, un enregistrement vidéo sera démarré à la place. Cette fonctionalité est actuellement en beta et pourrait se comporter incorrectement. Si c’est le cas, merci de faire un rapport d’erreur sur GitHub !",
+        "Settings.PhotoCaptureSettings.VideoRecording.Description": "Si activé, quand vous maintiendrez brièvement le geste de photo avec retardateur, un enregistrement vidéo sera démarré à la place. Cette fonctionnalité est actuellement en beta et pourrait se comporter incorrectement. Si c’est le cas, merci de faire un rapport d’erreur sur GitHub !",
+        "Settings.PhotoCaptureSettings.VideoRecordingStabilization": "Stabilisation vidéo",
+        "Settings.PhotoCaptureSettings.VideoRecordingStabilization.Description": "Activez cette option pour appliquer une stabilisation (lissage) à la position, l’orientation et le FOV de votre prise de vue. Une valeur plus haute appliquera plus de lissage, mais ralentira la réaction de la caméra à vos mouvements.",
+
         "Settings.PhotoCaptureSettings.NormalCaptureResolution": "Résolution des photos",
         "Settings.PhotoCaptureSettings.NormalCaptureResolution.Description": "Définit la résolution des photos prises normalement avec le geste ou avec le raccourci de clavier en mode bureau. Une résolution plus haute prendra plus de temps et d'espace, mais donnera plus de détail.",
         "Settings.PhotoCaptureSettings.TimerCaptureResolution": "Résolution des photos avec retardateur",
@@ -1997,6 +2010,12 @@
         "Settings.VideoCaptureSettings.VideoBitrateMbps.Description": "Bitrate utilisé pour l’encodage des vidéos enregistrées. Un bitrate plus haut résultera en une meilleure qualité visuelle, mais aussi en des fichiers plus volumineux.",
         "Settings.VideoCaptureSettings.AudioBitrateKbps": "Bitrate Audio Kbps",
         "Settings.VideoCaptureSettings.AudioBitrateKbps.Description": "Bitrate utilisé pour l’encodage des pistes audio des vidéos enregistrées. Un bitrate plus haut résultera en une meilleure qualité auditive, mais aussi en des fichiers légèrement plus volumineux.",
+        "Settings.VideoCaptureSettings.Resolution": "Résolution",
+        "Settings.VideoCaptureSettings.Resolution.Description": "La résolution à utiliser pour vos captures vidéo. Contrôle également la résolution de prévisualisation de la caméra de diffusion.<br><br><color=hero.red>ATTENTION :</color> Une résolution supérieure à 1080p pourrait actuellement être trop coûteuse en ressources. Utiliser avec prudence.",
+        "Settings.VideoCaptureSettings.UseHardwareEncoding": "Encodage matériel",
+        "Settings.VideoCaptureSettings.UseHardwareEncoding.Description": "Quand activé, un encodeur vidéo matériel sera utilisé si disponible, ce qui pourrait résulter en une meilleure performance.<br><br>Désactiver cette option force l’usage de l’encodeur logiciel.<br><br>Désactivez cette option si vous rencontrez des problèmes avec l’encodage matériel ou si vous préférez le rendu visuel de l’encodeur logiciel.",
+        "Settings.VideoCaptureSettings.UseExtraIOBuffering": "Extra tampon E/S",
+        "Settings.VideoCaptureSettings.UseExtraIOBuffering.Description": "Quand activé, l’enregistrement vidéo utilisera toujours un tampon supplémentaire pour les opérations entrée/sortie en mémoire. Si vos enregistrements sont saccadés, essayez d’activer cette option.<br><br>Note : Lorsque le jeu détecte que le fichier de sortie doit être écrit sur un disque dur à plateau plutôt que sur un SSD, cette option est utilisée automatiquement.",
 
         "Settings.DesktopRenderSettings.FieldOfView": "Champ de vision",
         "Settings.DesktopRenderSettings.FieldOfView.Description": "Définit le champ de vision en mode bureau. Des valeurs plus grandes entraînera une vue plus large au coût de distortions sur les côtés de l'écran.",
@@ -2546,6 +2565,8 @@
         "Inspector.Wizard.UnpackTexture": "Extraire texture",
 
         "Inspector.Error": "<color=hero.red>Erreur ! Consulter les logs.</color>",
+
+        "Inspector.FABRIK_Chain.ResetEffectors": "Réinitialiser les poses des actionneurs",
 
         "UserInspector.Title": "Inspecteur d'utilisateurs",
 
